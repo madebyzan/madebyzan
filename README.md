@@ -16,8 +16,18 @@
 <p>
   <samp>
     I'm <strong>Zan</strong>, a full-stack developer working with <strong>TypeScript</strong>, <strong>Node.js</strong>, and the web.<br>
-    I enjoy building useful things, exploring software architecture, and sharing what I learn.
+    I build things I end up needing every day. Right now that is
+    <a href="https://github.com/madebyzan/knovum"><strong>Knovum</strong></a> — a local-first desktop
+    workspace for research, learning, and creation: your notes, PDFs, webpages and recordings in one
+    place, with answers that cite the exact page, paragraph or timestamp they came from.
+    MIT licensed, macOS and Windows.
   </samp>
+</p>
+
+<p>
+  <a href="https://github.com/madebyzan/knovum">
+    <img src="./assets/knovum.png" width="100%" alt="Knovum: sources, notes and recordings arranged on a canvas, with an answer that cites back to them." />
+  </a>
 </p>
 
 <h3>
