@@ -17,16 +17,16 @@
   <samp>
     I'm <strong>Zan</strong>, a full-stack developer working with <strong>TypeScript</strong>, <strong>Node.js</strong>, and the web.<br>
     I build things I end up needing every day. Right now that is
-    <a href="https://github.com/madebyzan/knovum"><strong>Knovum</strong></a> — a local-first desktop
-    workspace for research, learning, and creation: your notes, PDFs, webpages and recordings in one
-    place, with answers that cite the exact page, paragraph or timestamp they came from.
-    MIT licensed, macOS and Windows.
+    <a href="https://github.com/madebyzan/knovum"><strong>Knovum</strong></a> — a local-first AI
+    knowledge workspace that brings notes, webpages, documents, video and recordings into one visual
+    space, so you can connect what you know, go deeper with AI, and turn it into cited answers,
+    documents, subtitled videos and voiceovers. It is MIT licensed and runs on macOS and Windows.
   </samp>
 </p>
 
 <p>
   <a href="https://github.com/madebyzan/knovum">
-    <img src="./assets/knovum.png" width="100%" alt="Knovum: sources, notes and recordings arranged on a canvas, with an answer that cites back to them." />
+    <img src="./assets/knovum.png" width="100%" alt="Knovum banner art: the Knovum mascot beside the app icon and floating source tiles, under the line 'One space. All your knowledge.'" />
   </a>
 </p>
 
