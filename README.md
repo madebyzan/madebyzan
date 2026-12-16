@@ -1,7 +1,7 @@
 ### Zane
 
 Systems-minded frontend architect and independent open-source builder.  
-Creator of **[Knovum](https://github.com/madebyzan/knovum)** · Original TypeScript SDK author of **[mcp-use](https://github.com/mcp-use/mcp-use)** · Contributor to **[LangChain.js](https://github.com/langchain-ai/langchainjs)**.
+Creator of **[Knovum](https://github.com/madebyzan/knovum)** · Original TypeScript SDK author of **[mcp-use](https://github.com/mcp-use/mcp-use)** · **[LangChain.js](https://github.com/langchain-ai/langchainjs)** Top All-Time Contributor.
 
 #### Flagship — Knovum
 
@@ -12,8 +12,8 @@ Featured in the official showcases and ecosystem lists of **Konva**, **Reka UI**
 #### Open-Source Impact
 
 - **[mcp-use](https://github.com/mcp-use/mcp-use)** / **[mcp-use-ts](https://github.com/mcp-use/mcp-use-ts)** — Authored the original TypeScript implementation (`MCPClient`, `MCPSession`, `ServerManager`, and STDIO/SSE/WebSocket transport connectors) that bootstrapped the official TypeScript SDK and merged into the `mcp-use` monorepo.
-- **[LangChain.js](https://github.com/langchain-ai/langchainjs)** — Implemented `BaiduQianfanEmbeddings` in `@langchain/community` ([#4926](https://github.com/langchain-ai/langchainjs/pull/4926)), adding native Qianfan embedding support to the LangChain.js ecosystem.
-- *Additional merged contributions across [Dify](https://github.com/langgenius/dify), [Vane](https://github.com/ItzCrazyKns/Vane), [vue-vben-admin](https://github.com/vbenjs/vue-vben-admin), and [MiniSearch](https://github.com/felladrin/MiniSearch).*
+- **[LangChain.js](https://github.com/langchain-ai/langchainjs)** — Recognized by LangChain as a **Top All-Time Contributor** *(listed under former handle `@zandko`)*; shipped native `BaiduQianfanEmbeddings` support in `@langchain/community` ([#4926](https://github.com/langchain-ai/langchainjs/pull/4926)).
+- *Additional merged contributions to [Dify](https://github.com/langgenius/dify), [Vane](https://github.com/ItzCrazyKns/Vane), [vue-vben-admin](https://github.com/vbenjs/vue-vben-admin), and [MiniSearch](https://github.com/felladrin/MiniSearch).*
 
 #### Selected Projects
 
@@ -21,9 +21,8 @@ Featured in the official showcases and ecosystem lists of **Konva**, **Reka UI**
 | :--- | :--- | :--- |
 | **[knovum](https://github.com/madebyzan/knovum)** | Local-first AI knowledge workspace with infinite canvas, hybrid search, and MCP/ACP | Rust · Tauri · Vue |
 | **[knovum-inference-runtime](https://github.com/madebyzan/knovum-inference-runtime)** | Prebuilt cross-platform C++ inference runtime (`whisper.cpp`, `sherpa-onnx`, ONNX Runtime) | CMake · C++ |
-| **[endpoint-plus](https://github.com/madebyzan/endpoint-plus)** | Cross-platform TypeScript HTTP client with Vite DevTools type generation and agent skills | TypeScript · Vite |
-| **[comfyui-sdk](https://github.com/madebyzan/comfyui-sdk)** | TypeScript-first client SDK for programmatic ComfyUI workflows | TypeScript |
-| **[skills](https://github.com/madebyzan/skills)** | Reusable agent skills and architecture guardrails for engineering workflows | Python · Markdown |
+| **[searxng](https://github.com/madebyzan/searxng)** | TypeScript client for the SearXNG metasearch API, published as [`searxng`](https://www.npmjs.com/package/searxng) on npm | TypeScript |
+| **[comfyui-sdk](https://github.com/madebyzan/comfyui-sdk)** | TypeScript-first client SDK for programmatic ComfyUI workflows, published on [npm](https://www.npmjs.com/package/comfyui-sdk) | TypeScript |
 | **[vue-h5-template](https://github.com/madebyzan/vue-h5-template)** | Production mobile web starter template for Vue | Vue · JavaScript |
 
 #### Technical Focus
