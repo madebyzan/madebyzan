@@ -1,91 +1,27 @@
-<!-- Upload README.md and the assets/ directory together. -->
-<!-- Contact details come from the supplied README; no mockup metrics are included. -->
+### Zane
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.png">
-  <img src="./assets/hero.png" alt="Hi, I'm Zan — full-stack developer. Build, explore, share. A pixel cat beside a moonlit desk." width="100%">
-</picture>
+Frontend architect and independent open-source builder.  
+Working at the intersection of **TypeScript**, **Rust**, and **local-first AI software** — designing desktop tools, developer infrastructure, and quiet, durable interfaces.
 
-<h3>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
-  <img src="./assets/about-light.svg" alt="~/about">
-</picture>
-</h3>
+#### Currently Building
 
-<p>
-  <samp>
-    I'm <strong>Zan</strong>, a full-stack developer working with <strong>TypeScript</strong>, <strong>Node.js</strong>, and the web.<br>
-    I build things I end up needing every day. Right now that is
-    <a href="https://github.com/madebyzan/knovum"><strong>Knovum</strong></a> — a local-first AI
-    knowledge workspace that brings notes, webpages, documents, video and recordings into one visual
-    space, so you can connect what you know, go deeper with AI, and turn it into cited answers,
-    documents, subtitled videos and voiceovers. It is MIT licensed and runs on macOS and Windows.
-  </samp>
-</p>
+**[Knovum](https://github.com/madebyzan/knovum)** ([knovum.app](https://knovum.app)) — A local-first AI knowledge workspace built with Rust, Tauri, Vue, SQLite, and LanceDB. It brings scattered notes, PDFs, and recordings into an infinite 2D canvas, a typed knowledge graph, and provenance-aware cited answers. MIT licensed, running natively on macOS and Windows.
 
-<p>
-  <a href="https://github.com/madebyzan/knovum">
-    <img src="./assets/knovum.png" width="100%" alt="Knovum banner art: the Knovum mascot beside the app icon and floating source tiles, under the line 'One space. All your knowledge.'" />
-  </a>
-</p>
+#### Selected Open Source
 
-<h3>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" alt="~/stack">
-</picture>
-</h3>
+- **[knovum](https://github.com/madebyzan/knovum)** — Local-first desktop AI knowledge workspace with an infinite canvas, hybrid semantic search, and MCP/ACP support. *(Rust · Tauri · Vue)*
+- **[knovum-inference-runtime](https://github.com/madebyzan/knovum-inference-runtime)** — Prebuilt cross-platform C++ inference binaries (`whisper.cpp`, `sherpa-onnx`, ONNX Runtime) for desktop AI apps. *(CMake · C++)*
+- **[endpoint-plus](https://github.com/madebyzan/endpoint-plus)** — Cross-platform TypeScript HTTP client for browsers, Node.js, and mini-programs, with a Vite DevTools type-generation overlay. *(TypeScript)*
+- **[comfyui-sdk](https://github.com/madebyzan/comfyui-sdk)** — TypeScript-first client SDK for programmatic ComfyUI workflows. *(TypeScript)*
+- **[skills](https://github.com/madebyzan/skills)** — Reusable agent skills and guardrails for software engineering workflows across TypeScript, Rust, and Python. *(Python · Markdown)*
+- **[vue-h5-template](https://github.com/madebyzan/vue-h5-template)** — Production mobile web starter template for Vue. *(Vue · JavaScript)*
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/typescript-dark.svg">
-    <img src="./assets/typescript-light.svg" alt="TypeScript" width="88">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/nodejs-dark.svg">
-    <img src="./assets/nodejs-light.svg" alt="Node.js" width="88">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/react-dark.svg">
-    <img src="./assets/react-light.svg" alt="React" width="88">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/vue-dark.svg">
-    <img src="./assets/vue-light.svg" alt="Vue" width="88">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/nextjs-dark.svg">
-    <img src="./assets/nextjs-light.svg" alt="Next.js" width="88">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tailwind-dark.svg">
-    <img src="./assets/tailwind-light.svg" alt="Tailwind" width="88">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/docker-dark.svg">
-    <img src="./assets/docker-light.svg" alt="Docker" width="88">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/git-dark.svg">
-    <img src="./assets/git-light.svg" alt="Git" width="88">
-  </picture>
-</p>
+#### Focus
 
-<p><samp>Also in the toolbox: MySQL · Redis · MongoDB · GraphQL · Linux.</samp></p>
+- **Local-first & desktop systems** — Rust, Tauri, SQLite/FTS5, embedded vector retrieval, and reproducible native C++ runtime packaging.
+- **Frontend architecture & DX** — TypeScript, Vue, Vite tooling, design systems, and low-ceremony developer ergonomics.
+- **AI engineering** — Provenance-tracked retrieval, open protocols (MCP/ACP), and deterministic engineering guardrails.
 
-<h3>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/writing-dark.svg">
-  <img src="./assets/writing-light.svg" alt="~/writing">
-</picture>
-</h3>
+#### Writing & Elsewhere
 
-<p>
-  <samp>
-    Notes on web development, software architecture, and things learned by doing.<br>
-    <a href="https://juejin.cn/user/2893570303354238">Read my articles on Juejin →</a>
-  </samp>
-</p>
-
-<br>
+[Website](https://zandev.cn) · [Knovum](https://knovum.app) · [X](https://x.com/zane_twi) · [DEV](https://dev.to/zand) · [Juejin](https://juejin.cn/user/2893570303354238) · [YouTube](https://www.youtube.com/@Zane_YTube) · [Email](mailto:zandko@126.com)
